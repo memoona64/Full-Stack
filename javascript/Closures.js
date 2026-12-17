@@ -1,3 +1,4 @@
+//Scope
 // function sayHi(){
 //     let msg = "Hello"
 //     console.log(msg)
@@ -9,6 +10,8 @@
 
 
 
+
+// Laxical Scope
 // let a = 10
 // function outer(){
     
